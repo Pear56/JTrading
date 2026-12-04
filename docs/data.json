@@ -1,10 +1,10 @@
 {
   "etf_code": "512890",
   "etf_name": "红利低波ETF",
-  "rsi": 49.54,
+  "rsi": 48.07,
   "rsi_period": 15,
-  "market_date": "2026-12-02",
-  "price": 1.241,
+  "market_date": "2026-12-03",
+  "price": 1.238,
   "buy_threshold": 32,
   "sell_threshold": 77,
   "signal": "持有",
@@ -12,5 +12,5 @@
   "strategy": "RSI(15) EMA 32/77",
   "backtest_return": "281.16%",
   "backtest_annual": "18.55%",
-  "timestamp": "2026-12-03 11:57:32 (北京时间)"
+  "timestamp": "2026-12-04 13:19:31 (北京时间)"
 }
