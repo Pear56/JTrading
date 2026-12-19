@@ -1,8 +1,8 @@
 {
   "rsi_period": 15,
-  "rsi_buy_base": 35,
-  "rsi_sell_base": 72,
-  "vol_window": 52,
-  "k_vol": -0.47397364209421555,
+  "rsi_buy_base": 34,
+  "rsi_sell_base": 71,
+  "vol_window": 48,
+  "k_vol": -0.35860275694103455,
   "vol_anchor": 15.0
 }
